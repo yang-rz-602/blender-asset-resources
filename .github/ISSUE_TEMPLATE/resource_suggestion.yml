@@ -1,0 +1,49 @@
+name: Resource suggestion
+description: Suggest a Blender asset resource, tool, or library.
+title: "Add resource: "
+labels: ["resource"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+      placeholder: "Poly Haven"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      placeholder: "https://example.com"
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Resource type
+      options:
+        - Models
+        - Materials
+        - HDRI
+        - Characters
+        - Animation
+        - Rigging
+        - AI generation
+        - Blender add-on
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License or terms
+      placeholder: "CC0, CC-BY, Standard License, unknown..."
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Why should it be included?
+      description: Include strengths, limitations, and best use cases.
+    validations:
+      required: true

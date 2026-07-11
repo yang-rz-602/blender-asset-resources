@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the license guide
+    url: https://github.com/yang-rz-602/blender-asset-resources/blob/main/docs/license-guide.md
+    about: Check the license checklist before suggesting assets.

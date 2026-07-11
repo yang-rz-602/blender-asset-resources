@@ -1,8 +1,37 @@
 # Blender Asset Resources
 
+![Blender Asset Resources](media/banner.svg)
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-111827.svg)](LICENSE)
+[![Curated List](https://img.shields.io/badge/type-curated%20resource%20guide-F97316.svg)](#推荐资源库)
+[![Blender](https://img.shields.io/badge/focus-Blender%20assets-2563EB.svg)](https://www.blender.org/)
+[![Digital Human](https://img.shields.io/badge/workflow-digital%20human-10B981.svg)](docs/digital-human-workflow.md)
+
 一个面向 Blender 创作者、数字人项目、游戏原型和可视化应用的高质量素材资源导航。
 
 本仓库不重新分发第三方素材文件，只整理官方入口、适用场景、授权风险和推荐工作流，方便公开分享和持续维护。
+
+## 这个仓库适合谁
+
+- 想快速找到可靠 Blender 模型、材质、HDRI、动作和角色资源的人。
+- 想做 3D 数字人、虚拟讲解员、桌面助手或游戏 NPC 的开发者。
+- 想搭建个人 Blender Asset Browser 素材库的创作者。
+- 想公开发布作品，但担心素材授权问题的学生、独立开发者和小团队。
+
+## 导航
+
+- [快速选择](#快速选择)
+- [推荐资源库](#推荐资源库)
+- [免费/CC0 素材库](#免费cc0-素材库)
+- [Blender 内置/插件式素材平台](#blender-内置插件式素材平台)
+- [人物与数字人资源](#人物与数字人资源)
+- [动作、绑定与表情](#动作绑定与表情)
+- [商业和大型素材平台](#商业和大型素材平台)
+- [AI 生成 3D 素材](#ai-生成-3d-素材)
+- [推荐工作流](#推荐工作流)
+- [文件格式建议](#文件格式建议)
+- [扩展文档](#扩展文档)
+- [贡献方式](#贡献方式)
 
 ## 快速选择
 
@@ -288,6 +317,23 @@
 | `.fbx` | Unity、Unreal、Maya、动作和骨骼管线 | 材质可能需要重新整理 |
 | `.obj` | 静态模型交换 | 不适合复杂骨骼和动画 |
 | `.usd` / `.usdz` | Omniverse、Apple、复杂场景交换 | 生态兼容性需按目标软件验证 |
+
+## 扩展文档
+
+- [Blender Asset Library Setup](docs/blender-asset-library-setup.md)：如何把下载资源整理成自己的 Blender 素材库。
+- [Digital Human Workflow](docs/digital-human-workflow.md)：从基础人物到可说话数字人的制作流程。
+- [License Guide](docs/license-guide.md)：公开项目使用第三方素材前的授权检查。
+- [Resource Card Template](docs/resource-card-template.md)：新增资源时使用的标准卡片格式。
+
+## 资源质量标准
+
+推荐资源时优先考虑：
+
+- 官方入口清晰，来源稳定。
+- 授权信息明确，最好有 CC0、开源许可证或清楚的商业条款。
+- 对 Blender 友好，支持 `.blend`、`.glb`、`.fbx`、PBR 贴图或插件导入。
+- 能用于真实项目，而不只是预览好看。
+- 有明确限制说明，例如免费额度、商用限制、署名要求、导出格式限制。
 
 ## 贡献方式
 
