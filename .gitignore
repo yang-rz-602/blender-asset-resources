@@ -1,0 +1,20 @@
+.DS_Store
+Thumbs.db
+
+# Do not commit downloaded third-party assets unless their license explicitly allows redistribution.
+downloads/
+assets/
+*.blend1
+*.blend2
+*.tmp
+
+# Large generated files
+*.fbx
+*.glb
+*.gltf
+*.obj
+*.stl
+*.usd
+*.usdz
+*.zip
+*.7z
